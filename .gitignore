@@ -2,4 +2,3 @@
 __pycache__/
 build/
 dist/
-messy_IMDB_dataset.csv
